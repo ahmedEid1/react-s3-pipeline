@@ -1,5 +1,7 @@
 # Frontend Deployment Documentation
-
+#### Related Repositories
+- [flask-k8s-pipeline](https://github.com/ahmedEid1/flask-k8s-pipeline) — Backend API deployment with Docker, Kubernetes, and Keycloak
+----
 ## Overview
 
 This document provides a detailed explanation of the frontend deployment process, including
